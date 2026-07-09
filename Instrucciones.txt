@@ -31,7 +31,7 @@ export const mockNotes = [
   {
     userId: 1,
     id: 2,
-    title: "Estudiar para el examen de Vitest",
+    title: "Estudiar para el examen de React",
     body: "repasar hooks, props y estado",
   },
   {
