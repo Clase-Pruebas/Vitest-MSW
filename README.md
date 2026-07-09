@@ -1,9 +1,9 @@
 #Instala los modulos con 
         npm i
 
-Sigue estrictamente estos pasos para realizar su entrega:
+Sigue estrictamente estos pasos para realizar tu entrega:
 - Arriba a la derecha, hagan clic en el botón que dice Fork.
-- Hagan clic en Create fork. Esto creará una copia exacta de mi proyecto en sus propias cuentas de GitHub.
+- Haz clic en Create fork. Esto creará una copia exacta de mi proyecto en tu propia cuenta de GitHub.
 - Ve a la copia del proyecto que ahora está en tu perfil, y clónalo
 - Abre la terminal dentro de la carpeta del proyecto y muévete a una nueva rama con tu nombre (reemplaza apellido-nombre con tus datos en minúsculas y sin espacios):
             git checkout -b entrega/apellido-nombre
