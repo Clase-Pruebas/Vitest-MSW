@@ -1,0 +1,43 @@
+Instala las librerias necesarias para realizar las pruebas.
+Configura el entorno de vitest y msw
+Las pruebas las harás al App.jsx
+Cada una es un it
+1. Renderiza las 3 notas iniciales que regresa el mock.
+2. Renderiza el texto "Organiza tus Notas !", o sea que aparezca.
+3. Los títulos "Estudiar para el examen de React" y "Aprender MSW"
+   deben aparecer.
+4. Agrega una nueva nota llamada "ideas" y verifica que se haya agregado.
+5. Muestra un mensaje de error si el servidor responde 500
+6. Muestra "No se encontraron notas" si el servidor regresa un
+   arreglo vacío.
+
+Para la prueba 5 usa la siguiente instruccion antes del renderizado
+server.use(
+      http.get(getApiUrl("posts"), () => {
+        return new HttpResponse(null, { status: 500 });
+      })
+    );
+Para la prueba 6 usa casi la misma instruccion, solo cambia la respuesta del json para lo que pide.
+
+
+Los datos del mock son los siguientes
+export const mockNotes = [
+  {
+    userId: 1,
+    id: 1,
+    title: "Comprar café",
+    body: "necesitamos más café para la oficina",
+  },
+  {
+    userId: 1,
+    id: 2,
+    title: "Estudiar para el examen de Vitest",
+    body: "repasar hooks, props y estado",
+  },
+  {
+    userId: 1,
+    id: 3,
+    title: "Aprender MSW",
+    body: "practicar mocking de peticiones con vitest",
+  },
+];
