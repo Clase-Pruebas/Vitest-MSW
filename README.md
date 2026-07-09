@@ -1,16 +1,15 @@
-# React + Vite
+#Instala los modulos con 
+        npm i
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Sigue estrictamente estos pasos para realizar su entrega:
+- Arriba a la derecha, hagan clic en el botón que dice Fork.
+- Hagan clic en Create fork. Esto creará una copia exacta de mi proyecto en sus propias cuentas de GitHub.
+- Ve a la copia del proyecto que ahora está en tu perfil, y clónalo
+- Abre la terminal dentro de la carpeta del proyecto y muévete a una nueva rama con tu nombre (reemplaza apellido-nombre con tus datos en minúsculas y sin espacios):
+            git checkout -b entrega/apellido-nombre
+- Modifica el código correspondiente, ejecuta tus pruebas y guarden tu avance localmente
+            git add .
+            git commit -m "Entrega de pruebas de [Tu Nombre]"
+- Publica tu rama en tu servidor
+            git push -u origin entrega/apellido-nombre
+- Entra a tu repositorio en la página de GitHub. Verás un botón verde arriba que dice Compare & pull request. Haz clic ahí.Asegurate de que la base apunte a mi repositorio original y haz clic en Create pull request.
