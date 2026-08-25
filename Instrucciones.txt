@@ -3,7 +3,7 @@ Configura el entorno de vitest y msw
 Las pruebas las harás al App.jsx
 Cada una es un it
 1. Renderiza las 3 notas iniciales que regresa el mock.
-2. Renderiza el texto "Organiza tus Notas !", o sea que aparezca.
+2. Renderiza el texto "Organiza tus Notas !", o sea que aparezca. yap
 3. Los títulos "Estudiar para el examen de React" y "Aprender MSW"
    deben aparecer.
 4. Agrega una nueva nota llamada "ideas" y verifica que se haya agregado.
